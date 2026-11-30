@@ -28,3 +28,7 @@ python hello.py
 - [x] 推送到 GitHub
 - [x] 分支 + Pull Request
 - [x] GitHub Pages
+
+## License
+
+MIT © 2026 zeoc-c。见 [LICENSE](LICENSE)。
