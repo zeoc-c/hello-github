@@ -23,5 +23,5 @@ python hello.py
 - [x] 本地建库
 - [x] 第一次 commit
 - [x] 推送到 GitHub
-- [ ] 分支 + Pull Request
+- [x] 分支 + Pull Request
 - [ ] GitHub Pages
