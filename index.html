@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hello, GitHub</title>
+<style>
+  :root {
+    --paper: #f4efe4;
+    --card: #faf6ec;
+    --ink: #211d16;
+    --muted: #7c7060;
+    --line: rgba(45, 37, 24, .14);
+    --red: #b23a2a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background:
+      radial-gradient(1200px 700px at 10% -10%, rgba(178, 58, 42, .06), transparent 60%),
+      radial-gradient(900px 600px at 100% 0%, rgba(63, 107, 83, .05), transparent 55%),
+      var(--paper);
+    color: var(--ink);
+    font-family: "Segoe UI", -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    width: min(660px, 100%);
+    padding: 48px 0;
+  }
+  .seal {
+    width: 50px;
+    height: 50px;
+    display: grid;
+    place-items: center;
+    border-radius: 8px;
+    background: var(--red);
+    color: #faf3e4;
+    font-family: Georgia, "Songti SC", serif;
+    font-size: 27px;
+    transform: rotate(-4deg);
+    box-shadow: 0 10px 24px -14px rgba(178, 58, 42, .8);
+  }
+  .eyebrow {
+    margin: 28px 0 0;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .26em;
+    color: var(--red);
+  }
+  h1 {
+    margin: 8px 0 22px;
+    font-family: Georgia, "Songti SC", "STSong", serif;
+    font-size: clamp(42px, 10vw, 68px);
+    font-weight: 600;
+    line-height: 1.08;
+    letter-spacing: -.02em;
+  }
+  p {
+    margin: 0 0 16px;
+    max-width: 36em;
+    font-size: 15.5px;
+    line-height: 1.8;
+    color: #4d4436;
+  }
+  .meta {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  code {
+    padding: 1px 6px;
+    border-radius: 5px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    font-family: "Cascadia Mono", Consolas, monospace;
+    font-size: 12.5px;
+  }
+  a { color: var(--red); }
+</style>
+</head>
+<body>
+<main>
+  <div class="seal">始</div>
+  <p class="eyebrow">MY FIRST REPOSITORY</p>
+  <h1>Hello,<br>GitHub.</h1>
+  <p>这是一页用来练手的网页。它现在躺在本地，下一步会被 <code>git push</code> 推到 GitHub，再通过 Pages 变成一个公开网址。</p>
+  <p>改一行，提交一次，推上去。版本控制的全部乐趣就在这个循环里。</p>
+  <p class="meta">练习仓库 · 2026</p>
+</main>
+</body>
+</html>

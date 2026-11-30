@@ -1,0 +1,17 @@
+# 环境与密钥：绝不提交
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 日志与临时文件
+*.log
+tmp/
+
+# 系统文件
+.DS_Store
+Thumbs.db
