@@ -2,6 +2,9 @@
 
 我的第一个 GitHub 练习仓库。用来把「本地改代码 → 提交 → 推送 → 分支 → PR → Pages」完整走一遍。
 
+- 线上页面：https://zeoc-c.github.io/hello-github/
+- 仓库地址：https://github.com/zeoc-c/hello-github
+
 ## 文件
 
 | 文件 | 作用 |
@@ -24,4 +27,4 @@ python hello.py
 - [x] 第一次 commit
 - [x] 推送到 GitHub
 - [x] 分支 + Pull Request
-- [ ] GitHub Pages
+- [x] GitHub Pages
