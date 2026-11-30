@@ -21,7 +21,7 @@ python hello.py
 ## 进度
 
 - [x] 本地建库
-- [ ] 第一次 commit
-- [ ] 推送到 GitHub
+- [x] 第一次 commit
+- [x] 推送到 GitHub
 - [ ] 分支 + Pull Request
 - [ ] GitHub Pages
